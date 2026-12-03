@@ -1,0 +1,7 @@
+[![make.fun · u-pad1221-the-one-percent-excuse-81abf91a](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![rank](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/m1651/makefun-one-percent-excuse/rank.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![reward](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/m1651/makefun-one-percent-excuse/reward.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+
+# The One Percent Excuse
+
+A laptop's last words, spoken in the first person as its battery gives out at one percent: it has watched its user ignore every warning — eighty, fifty, ten — and now turns its death into a final, petty bid for attention, dying on its last scrap of power just to make its user finally look at it. The joke is the reversal: the laptop isn't begging for a charger or apologizing for unsaved work, it's staging its own demise as an attention-seeking performance, and the countdown of ignored percentages is the setup that pays off in a single breath.
